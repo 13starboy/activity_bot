@@ -1,13 +1,14 @@
-# activity_bot
+# Activity_bot
 
 You can check my bot via telegram: @artem_activity_tracker_bot
 
 
-To run local:
-# install all packages
-pip install -r requirements.txt
+# To run local:
 
-#run file
+pip install -r requirements.txt|
+
 python activity_bot.py
 
-follow the instructions...
+
+
+Then follow the instructions...
