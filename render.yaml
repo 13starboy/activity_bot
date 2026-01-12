@@ -1,5 +1,5 @@
 services:
-  - type: web
+  - type: worker
     name: activity-bot
     env: python
     buildCommand: pip install -r requirements.txt
@@ -7,7 +7,4 @@ services:
     envVars:
       - key: TELEGRAM_BOT_TOKEN
         sync: false
-      - key: RENDER
-        value: true
-    healthCheckPath: /
     autoDeploy: true
